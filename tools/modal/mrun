@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Entry point. Needs a Python with the modal client: $MODAL_PYTHON, the `uv tool install modal`
+# interpreter, or uv run as a fallback.
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+py="${MODAL_PYTHON:-$HOME/.local/share/uv/tools/modal/bin/python}"
+if [[ -x "$py" ]]; then exec "$py" "$here/cli.py" "$@"; fi
+exec uv run --quiet --with 'modal>=1.6,<2' python "$here/cli.py" "$@"

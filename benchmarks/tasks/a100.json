@@ -1,0 +1,5 @@
+[
+  {"name": "t12odd-a8-e4", "args": ["--tag", "t12odd-a8-e4", "--suite", "truncation", "--problem", "12-odd", "--nact", "8", "--emax", "4", "--repeat", "2"]},
+  {"name": "t12odd-a8-e5", "args": ["--tag", "t12odd-a8-e5", "--suite", "truncation", "--problem", "12-odd", "--nact", "8", "--emax", "5", "--repeat", "2"]},
+  {"name": "s16-a8-e4", "args": ["--tag", "s16-a8-e4", "--suite", "scaling", "--nodes", "4", "4", "4", "4", "--nact", "8", "--emax", "4", "--ncv", "16", "--sigma-s"]}
+]

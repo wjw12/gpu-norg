@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "gpu-norg: Matrix-free GPU natural-orbital impurity solver with causal discrete self-energy"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Jiewen
+    email: jiewenw96@gmail.com
+    affiliation: Independent researcher
+version: 0.1.0
+repository-code: "https://github.com/wjw12/gpu-norg"
+license: Apache-2.0
+keywords:
+  - natural orbital renormalization group
+  - impurity solver
+  - cluster dynamical mean-field theory
+  - causal self-energy
+  - superconductivity
+  - GPU

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpu-norg"
+version = "0.1.0"
+description = "Matrix-free GPU natural-orbital active-space impurity solver with causal discrete self-energy (Sigma_S) for normal and superconducting cluster DMFT"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Jiewen Wang", email = "jiewenw96@gmail.com" }]
+keywords = [
+    "impurity-solver",
+    "natural-orbitals",
+    "norg",
+    "configuration-interaction",
+    "cluster-dmft",
+    "self-energy",
+    "superconductivity",
+    "gpu",
+    "cupy",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=2.0,<3",
+    "scipy>=1.14",
+]
+
+[project.optional-dependencies]
+cuda12 = ["cupy-cuda12x>=14,<15"]
+cuda13 = ["cupy-cuda13x>=14,<15"]
+test = ["pytest>=7"]
+
+[project.scripts]
+gpu-norg-solve = "gpu_norg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
