@@ -55,7 +55,6 @@ active Nambu bath spin-orbitals):
 |---:|---:|---|---|---:|---:|---:|---|
 | 12 | 4 | 6.15M (1.50 × 10⁸) | H100 80GB | **11.9 s** | **25.6 s** | 1.6 GiB | ΔE = 6.4×10⁻⁷ t, pairing err +0.05% |
 | 14 | 4 | 14.9M (2.27 × 10⁹) | H100 80GB | **33.0 s** | **65.5 s** | 5.1 GiB | ΔE = 9.0×10⁻⁵ t, pairing err +0.18% |
-| 16 | 3 | 5.81M (3.45 × 10¹⁰) | RTX 4060 Ti 16GB | 84.8 s | 185 s | 1.6 GiB | d-wave pair 0.0277 (0.0262 at E_max = 5) |
 | 16 | 5 | 127M (3.45 × 10¹⁰) | H100 80GB | **5 min 32 s** | **10 min 21 s** | 34.7 GiB | ΔE_imp = 9.6×10⁻⁵ t vs. E_max = 4, causal Σ_S |
 | 20 | 4 | 97.5M (8.06 × 10¹²) | H100 80GB | **5 min 15 s** | **9 min 21 s** | 33.7 GiB | 6 bath levels per antinodal irrep, causal Σ_S |
 
