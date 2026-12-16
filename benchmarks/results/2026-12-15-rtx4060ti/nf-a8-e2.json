@@ -1,0 +1,115 @@
+{
+  "tag": "nf-a8-e2",
+  "gpu_norg_sha256": "0ffffa36c3fb1d54698be01d6e84db29311099bbbb9dbfdd282c6f3c30ca17c3",
+  "device": {
+    "backend": "gpu",
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "cpu": "x86_64",
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "sm_count": 34,
+    "compute_capability": "8.9",
+    "total_bytes": 17175150592,
+    "free_bytes_at_start": 15962472448,
+    "cuda_runtime": 13020,
+    "cupy": "14.2.0",
+    "smi": {
+      "name": "NVIDIA GeForce RTX 4060 Ti",
+      "memory.total": "16380",
+      "driver_version": "616.92",
+      "clocks.sm": "2610",
+      "clocks.mem": "9001",
+      "power.limit": "165.00",
+      "temperature.gpu": "38"
+    }
+  },
+  "wall_seconds": 520.0547167930054,
+  "suite": "near_fermi",
+  "eps0": 0.03,
+  "delta_eps": 0.004,
+  "v0": 0.22,
+  "nact": 8,
+  "emax": 2,
+  "point_0": {
+    "eps_in": 0.03,
+    "dim_exact": 337904,
+    "dim_restricted": 51016,
+    "groups": [
+      4,
+      8,
+      4
+    ],
+    "dE": 0.0015714982094650054,
+    "exact": {
+      "eps_prop": 0.03,
+      "residual": 0.0,
+      "v_prop": 0.22
+    },
+    "dyson": {
+      "eps_prop": 0.4464288213567144,
+      "residual": 0.41642882135671444,
+      "v_prop": 0.9365328915853547,
+      "matsubara_max_err": 0.6892293359178818,
+      "real_max_im_sigma": 9.32822305943691,
+      "pick_min_ratio": -1.0
+    },
+    "sigma_s": {
+      "eps_prop": 0.031579969328518344,
+      "residual": 0.001579969328518345,
+      "v_prop": 0.22789041545885605,
+      "matsubara_max_err": 0.10551945600323771,
+      "real_max_im_sigma": -0.0037669640525091683,
+      "residue_min_eig": 0.0,
+      "pick_min_ratio": -5.798424883754216e-16,
+      "sum_rule": 1.7763568394002505e-15
+    }
+  },
+  "point_shifted": {
+    "eps_in": 0.026,
+    "dim_exact": 337904,
+    "dim_restricted": 51016,
+    "groups": [
+      4,
+      8,
+      4
+    ],
+    "dE": 0.0015738749186340328,
+    "exact": {
+      "eps_prop": 0.03001059857801073,
+      "residual": 0.00401059857801073,
+      "v_prop": 0.22006778528608947
+    },
+    "dyson": {
+      "eps_prop": 0.34394064894535614,
+      "residual": 0.3179406489453561,
+      "v_prop": 0.8441316500500305,
+      "matsubara_max_err": 0.8606811639976482,
+      "real_max_im_sigma": 9.327945170325243,
+      "pick_min_ratio": -1.0
+    },
+    "sigma_s": {
+      "eps_prop": 0.031614981626488015,
+      "residual": 0.005614981626488016,
+      "v_prop": 0.22800399601505414,
+      "matsubara_max_err": 0.10561338024715927,
+      "real_max_im_sigma": -0.00376730665104287,
+      "residue_min_eig": 0.0,
+      "pick_min_ratio": -4.55066605847373e-16,
+      "sum_rule": 1.3322676295501878e-15
+    }
+  },
+  "jacobian": {
+    "exact": {
+      "residual_slope": -1.0026496445026825,
+      "step_multiplier": 0.002649644502682527
+    },
+    "dyson": {
+      "residual_slope": 24.62204310283958,
+      "step_multiplier": 25.622043102839566
+    },
+    "sigma_s": {
+      "residual_slope": -1.0087530744924176,
+      "step_multiplier": 0.008753074492417676
+    }
+  }
+}

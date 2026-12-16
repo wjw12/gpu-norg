@@ -1,0 +1,115 @@
+{
+  "tag": "nf-a8-e2",
+  "gpu_norg_sha256": "0ffffa36c3fb1d54698be01d6e84db29311099bbbb9dbfdd282c6f3c30ca17c3",
+  "device": {
+    "backend": "gpu",
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "cpu": "x86_64",
+    "name": "NVIDIA H100 80GB HBM3",
+    "sm_count": 132,
+    "compute_capability": "9.0",
+    "total_bytes": 85031190528,
+    "free_bytes_at_start": 84478787584,
+    "cuda_runtime": 13020,
+    "cupy": "14.2.0",
+    "smi": {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memory.total": "81559",
+      "driver_version": "620.70.10",
+      "clocks.sm": "1980",
+      "clocks.mem": "2619",
+      "power.limit": "700.00",
+      "temperature.gpu": "27.31"
+    }
+  },
+  "wall_seconds": 151.70769636999998,
+  "suite": "near_fermi",
+  "eps0": 0.03,
+  "delta_eps": 0.004,
+  "v0": 0.22,
+  "nact": 8,
+  "emax": 2,
+  "point_0": {
+    "eps_in": 0.03,
+    "dim_exact": 337904,
+    "dim_restricted": 51016,
+    "groups": [
+      4,
+      8,
+      4
+    ],
+    "dE": 0.0015714982094934271,
+    "exact": {
+      "eps_prop": 0.03,
+      "residual": 0.0,
+      "v_prop": 0.22
+    },
+    "dyson": {
+      "eps_prop": 0.44642876049780417,
+      "residual": 0.4164287604978042,
+      "v_prop": 0.9365328280435379,
+      "matsubara_max_err": 0.6892293359135733,
+      "real_max_im_sigma": 9.328223059436846,
+      "pick_min_ratio": -1.0
+    },
+    "sigma_s": {
+      "eps_prop": 0.03157996940431183,
+      "residual": 0.0015799694043118345,
+      "v_prop": 0.2278904156998697,
+      "matsubara_max_err": 0.10551945600265629,
+      "real_max_im_sigma": -0.0037669640525091154,
+      "residue_min_eig": 0.0,
+      "pick_min_ratio": -4.912062505173598e-16,
+      "sum_rule": 1.9984014443252818e-15
+    }
+  },
+  "point_shifted": {
+    "eps_in": 0.026,
+    "dim_exact": 337904,
+    "dim_restricted": 51016,
+    "groups": [
+      4,
+      8,
+      4
+    ],
+    "dE": 0.0015738749186624545,
+    "exact": {
+      "eps_prop": 0.030010598578355578,
+      "residual": 0.004010598578355579,
+      "v_prop": 0.22006778528686308
+    },
+    "dyson": {
+      "eps_prop": 0.3439406292933423,
+      "residual": 0.31794062929334227,
+      "v_prop": 0.844131626185498,
+      "matsubara_max_err": 0.8606811639962001,
+      "real_max_im_sigma": 9.327945170325538,
+      "pick_min_ratio": -1.0
+    },
+    "sigma_s": {
+      "eps_prop": 0.031614981624463495,
+      "residual": 0.005614981624463496,
+      "v_prop": 0.22800399600717342,
+      "matsubara_max_err": 0.10561338024677423,
+      "real_max_im_sigma": -0.0037673066510428067,
+      "residue_min_eig": 0.0,
+      "pick_min_ratio": -5.863718941902849e-16,
+      "sum_rule": 8.881784197001252e-16
+    }
+  },
+  "jacobian": {
+    "exact": {
+      "residual_slope": -1.0026496445888948,
+      "step_multiplier": 0.0026496445888948145
+    },
+    "dyson": {
+      "residual_slope": 24.62203280111548,
+      "step_multiplier": 25.622032801115466
+    },
+    "sigma_s": {
+      "residual_slope": -1.0087530550379153,
+      "step_multiplier": 0.00875305503791543
+    }
+  }
+}

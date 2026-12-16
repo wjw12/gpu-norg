@@ -1,0 +1,65 @@
+{
+  "tag": "tw12-a8-e4",
+  "gpu_norg_sha256": "0ffffa36c3fb1d54698be01d6e84db29311099bbbb9dbfdd282c6f3c30ca17c3",
+  "device": {
+    "backend": "gpu",
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "cpu": "x86_64",
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "sm_count": 34,
+    "compute_capability": "8.9",
+    "total_bytes": 17175150592,
+    "free_bytes_at_start": 15962472448,
+    "cuda_runtime": 13020,
+    "cupy": "14.2.0",
+    "smi": {
+      "name": "NVIDIA GeForce RTX 4060 Ti",
+      "memory.total": "16380",
+      "driver_version": "616.92",
+      "clocks.sm": "2760",
+      "clocks.mem": "9001",
+      "power.limit": "165.00",
+      "temperature.gpu": "52"
+    }
+  },
+  "wall_seconds": 110.6593550669495,
+  "suite": "twist",
+  "nodes": [
+    2,
+    4,
+    4,
+    2
+  ],
+  "nb_spatial": 12,
+  "twist_ax": 0.01,
+  "unrotated_exact": false,
+  "nact": 8,
+  "emax": 4,
+  "ncv": 20,
+  "dim_zero": 6056970,
+  "dim_twist": 12302198,
+  "groups_zero": [
+    9,
+    8,
+    7
+  ],
+  "groups_twist": [
+    8,
+    8,
+    8
+  ],
+  "E_zero": -23.25687825636021,
+  "E_twist": -23.256887035196897,
+  "dE_twist": -8.778836686929026e-06,
+  "D_imp_per_site": -0.04389418343464513,
+  "residual_zero": 4.108919848496487e-12,
+  "residual_twist": 4.696721268473909e-12,
+  "discarded_twist": 0.1616823024109833,
+  "iterations_twist": 4,
+  "seconds_zero": 14.221024050028063,
+  "seconds_twist": 96.40221371490043,
+  "seconds_total": 110.62323776492849,
+  "pool_used_bytes_peak": 282968576,
+  "pool_held_bytes_peak": 1462901760
+}

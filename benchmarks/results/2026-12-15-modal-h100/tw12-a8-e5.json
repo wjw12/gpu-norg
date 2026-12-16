@@ -1,0 +1,65 @@
+{
+  "tag": "tw12-a8-e5",
+  "gpu_norg_sha256": "0ffffa36c3fb1d54698be01d6e84db29311099bbbb9dbfdd282c6f3c30ca17c3",
+  "device": {
+    "backend": "gpu",
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "cpu": "x86_64",
+    "name": "NVIDIA H100 80GB HBM3",
+    "sm_count": 132,
+    "compute_capability": "9.0",
+    "total_bytes": 85031190528,
+    "free_bytes_at_start": 84478787584,
+    "cuda_runtime": 13020,
+    "cupy": "14.2.0",
+    "smi": {
+      "name": "NVIDIA H100 80GB HBM3",
+      "memory.total": "81559",
+      "driver_version": "620.70.06",
+      "clocks.sm": "1980",
+      "clocks.mem": "2619",
+      "power.limit": "700.00",
+      "temperature.gpu": "36.69"
+    }
+  },
+  "wall_seconds": 28.323106481000003,
+  "suite": "twist",
+  "nodes": [
+    2,
+    4,
+    4,
+    2
+  ],
+  "nb_spatial": 12,
+  "twist_ax": 0.01,
+  "unrotated_exact": false,
+  "nact": 8,
+  "emax": 5,
+  "ncv": 14,
+  "dim_zero": 16360080,
+  "dim_twist": 32717558,
+  "groups_zero": [
+    8,
+    8,
+    8
+  ],
+  "groups_twist": [
+    8,
+    8,
+    8
+  ],
+  "E_zero": -23.256911337829788,
+  "E_twist": -23.256908903644273,
+  "dE_twist": 2.434185514488263e-06,
+  "D_imp_per_site": 0.012170927572441315,
+  "residual_zero": 2.0971161794883685e-12,
+  "residual_twist": 8.830677175978221e-12,
+  "discarded_twist": 0.16180338218667728,
+  "iterations_twist": 3,
+  "seconds_zero": 8.512112584,
+  "seconds_twist": 19.765797409,
+  "seconds_total": 28.277909993,
+  "pool_used_bytes_peak": 757217792,
+  "pool_held_bytes_peak": 3387644928
+}
